@@ -1,0 +1,100 @@
+name: QA Stok GA
+on:
+  push:
+    branches: [stok-ga]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  playwright:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Install
+        run: |
+          pip install playwright==1.49.1 openpyxl
+          python -m playwright install --with-deps chromium webkit firefox
+          npm i axe-core@4.10.2 --no-save
+      - name: Serve
+        run: |
+          python -m http.server 8766 > /dev/null 2>&1 &
+          sleep 2
+      - name: Tests
+        env: { TZ: Asia/Jakarta }
+        run: |
+          mkdir -p out
+          for e in chromium webkit firefox; do
+            for t in func store smoke ui; do
+              echo "=== $e $t ===" | tee -a out/report.txt
+              ENGINE=$e OUT=out/$e timeout 900 python qa/$t.py 2>&1 | grep -E "PASS|FAIL|TOTAL|ERR|ok|Error|::|Traceback|line [0-9]" | tee -a out/report.txt || true
+            done
+          done
+          echo "=== axe ===" | tee -a out/report.txt
+          OUT=out timeout 600 python qa/axe.py 2>&1 | tail -40 | tee -a out/report.txt || true
+      - name: Lighthouse
+        run: |
+          npx -y lighthouse@12 http://localhost:8766/index.html --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=out/lh-mobile.json || true
+          npx -y lighthouse@12 http://localhost:8766/index.html --quiet --preset=desktop --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=out/lh-desktop.json || true
+          node -e "for(const f of ['mobile','desktop']){try{const r=require('./out/lh-'+f+'.json');console.log(f,Object.values(r.categories).map(c=>c.title+': '+Math.round(c.score*100)).join(' | '));const bad=Object.values(r.audits).filter(a=>a.score!==null&&a.score<0.9&&a.scoreDisplayMode!=='informative'&&a.scoreDisplayMode!=='notApplicable').map(a=>' - '+a.id+' ('+a.score+'): '+a.title);console.log(bad.slice(0,30).join('\n'))}catch(e){console.log(f,'n/a',e.message)}}" | tee -a out/report.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: pw, path: out }
+  ios:
+    runs-on: macos-14
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Simulators
+        run: xcrun simctl list devices available | grep -E "iPhone|iPad" | tee sims.txt
+      - name: Shots
+        env: { TZ: Asia/Jakarta }
+        run: |
+          mkdir -p out
+          python3 -m http.server 8766 > /dev/null 2>&1 &
+          sleep 2
+          for DEV in "iPhone SE (3rd generation)" "iPhone 15" "iPhone 15 Pro Max" "iPad (10th generation)"; do
+            UDID=$(xcrun simctl list devices available | grep -F "$DEV (" | head -1 | grep -oE '[0-9A-F-]{36}')
+            [ -z "$UDID" ] && { echo "no $DEV" | tee -a out/ios.txt; continue; }
+            N=$(echo "$DEV" | tr -cd 'A-Za-z0-9')
+            xcrun simctl boot $UDID; xcrun simctl bootstatus $UDID -b
+            xcrun simctl status_bar $UDID override --time "09:41" || true
+            for TH in light dark; do
+              xcrun simctl ui $UDID appearance $TH
+              xcrun simctl openurl $UDID "http://localhost:8766/qa/seed.html?view=beranda&theme=$TH"; sleep 9
+              for V in beranda catat riwayat laporan data; do
+                for Y in 0 700 1400; do
+                  xcrun simctl openurl $UDID "http://localhost:8766/qa/act.html?view=$V&y=$Y"; sleep 4
+                  xcrun simctl io $UDID screenshot "out/$N-$TH-$V-$Y.png"
+                done
+              done
+              for A in picker person formerr detail edit confirm item settings karyawan filled; do
+                xcrun simctl openurl $UDID "http://localhost:8766/qa/act.html?act=$A"; sleep 6
+                xcrun simctl io $UDID screenshot "out/$N-$TH-act-$A.png"
+              done
+              xcrun simctl openurl $UDID "http://localhost:8766/index.html#beranda"; sleep 4
+              xcrun simctl io $UDID screenshot "out/$N-$TH-direct-beranda.png"
+            done
+            xcrun simctl shutdown $UDID
+          done
+          cp sims.txt out/
+      - uses: actions/upload-artifact@v4
+        with: { name: ios, path: out }
+  publish:
+    needs: [playwright, ios]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: res }
+      - name: Push results
+        run: |
+          cd res
+          git init -q; git checkout -q -b stok-ga-qa
+          git config user.name qa-bot; git config user.email qa-bot@users.noreply.github.com
+          echo "${{ github.sha }}" > SHA.txt
+          git add -A; git commit -qm "QA results ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stok-ga-qa

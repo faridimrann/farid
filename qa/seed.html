@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>QA seed</title></head><body style="margin:0">
+<iframe id="f" src="../index.html" style="width:1px;height:1px;border:0"></iframe>
+<script>
+var q=new URLSearchParams(location.search),view=q.get('view')||'beranda',theme=q.get('theme')||'auto';
+document.getElementById('f').onload=function(){var w=this.contentWindow;setTimeout(function(){
+ try{localStorage.removeItem('stokga.v1')}catch(e){}
+ w.location.reload();setTimeout(function(){var w2=document.getElementById('f').contentWindow;if(q.get('empty')!=='1')w2.StokGA.demo();
+  var s=JSON.parse(localStorage.getItem('stokga.v1')||'{}');if(s.set){s.set.theme=theme;localStorage.setItem('stokga.v1',JSON.stringify(s))}
+  location.replace('../index.html#'+view)},900)},300)};
+</script></body></html>
