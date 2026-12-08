@@ -66,6 +66,7 @@ jobs:
       - name: Shots
         env: { TZ: Asia/Jakarta }
         run: |
+          set +e
           mkdir -p out
           python3 -m http.server 8766 > /dev/null 2>&1 &
           sleep 2
@@ -73,7 +74,7 @@ jobs:
           import re
           names=[re.sub(r"\s*\(([0-9A-F-]{36})\).*","",l).strip() for l in open("sims.txt") if re.search(r"[0-9A-F-]{36}",l)]
           pick=[]
-          for pat in [r"^iPhone SE", r"^iPhone 1\d$", r"^iPhone 1\d Pro Max$", r"^iPad \("]:
+          for pat in [r"^iPhone (SE|1\de)", r"^iPhone 1\d$", r"^iPhone 1\d Pro Max$", r"^iPad (\(|mini|Air)"]:
               m=[n for n in names if re.search(pat,n)]
               if m and m[0] not in pick: pick.append(m[0])
           open("devs.txt","w").write("\n".join(pick)+"\n"); print(pick)
@@ -90,19 +91,19 @@ jobs:
               for V in beranda catat riwayat laporan data; do
                 for Y in 0 700 1400; do
                   xcrun simctl openurl $UDID "http://localhost:8766/qa/act.html?view=$V&y=$Y"; sleep 4
-                  xcrun simctl io $UDID screenshot "out/$N-$TH-$V-$Y.png"
+                  xcrun simctl io $UDID screenshot "out/$N-$TH-$V-$Y.png" >> out/ios.txt 2>&1 || echo "FAIL shot $N $TH $V $Y" >> out/ios.txt
                 done
               done
               for A in picker person formerr detail edit confirm item settings karyawan filled; do
                 xcrun simctl openurl $UDID "http://localhost:8766/qa/act.html?act=$A"; sleep 6
-                xcrun simctl io $UDID screenshot "out/$N-$TH-act-$A.png"
+                xcrun simctl io $UDID screenshot "out/$N-$TH-act-$A.png" >> out/ios.txt 2>&1 || echo "FAIL act $N $TH $A" >> out/ios.txt
               done
               xcrun simctl openurl $UDID "http://localhost:8766/index.html#beranda"; sleep 4
               xcrun simctl io $UDID screenshot "out/$N-$TH-direct-beranda.png"
             done
             xcrun simctl shutdown $UDID
           done 3< devs.txt
-          cp sims.txt devs.txt out/
+          cp sims.txt devs.txt out/; exit 0
       - name: Push ios results
         if: always()
         run: |
