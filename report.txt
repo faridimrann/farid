@@ -1,0 +1,195 @@
+=== chromium func ===
+PASS empty state shown
+PASS item title-case + unit
+PASS duplicate item blocked
+PASS person auto-filled
+PASS preview after = 7
+PASS log saved
+PASS form keeps person after save
+PASS over-take blocked
+PASS no extra log
+PASS masuk saved
+PASS low-stock warning shown
+PASS delete masuk blocked (negative)
+PASS delete + undo
+PASS edit exceeding blocked
+PASS future date blocked
+PASS rename person updates logs
+PASS delete div with people blocked
+PASS rename div cascades
+PASS no script injection
+PASS next month disabled
+PASS prev month renders
+PASS backup has data
+PASS wipe
+PASS restore
+PASS persist after reload
+PASS no page errors
+TOTAL 26 / 26
+=== chromium store ===
+PASS service worker active
+PASS SW controls page
+PASS second tab syncs
+PASS backup reminder shown
+PASS reminder hides after backup
+PASS loads offline
+PASS PDF offline
+PASS Excel offline
+PASS 14 months back renders
+PASS v1 migrated
+PASS beranda with 3000 logs < 2.5s
+PASS riwayat with 3000 logs < 2.5s
+PASS laporan with 3000 logs < 2.5s
+PASS no errors
+TOTAL 14 / 14
+=== chromium smoke ===
+m pdf ok
+m xlsx ok
+m ERR []
+d pdf ok
+d xlsx ok
+d ERR []
+n pdf ok
+n xlsx ok
+n ERR []
+=== chromium ui ===
+clip sr "Cari catatan" :: ['riwayat@1024x768/d', 'riwayat@1024x768/l', 'riwayat@1280x800/d', 'riwayat@1280x800/l', 'riwayat@1440x900/d', 'riwayat@1440x900/l'] 20
+small rSign 52x32 "" :: ['laporan@1024x768/d', 'laporan@1024x768/l', 'laporan@1280x800/d', 'laporan@1280x800/l', 'laporan@1440x900/d', 'laporan@1440x900/l'] 20
+=== webkit func ===
+PASS empty state shown
+PASS item title-case + unit
+PASS duplicate item blocked
+PASS person auto-filled
+PASS preview after = 7
+PASS log saved
+PASS form keeps person after save
+PASS over-take blocked
+PASS no extra log
+PASS masuk saved
+PASS low-stock warning shown
+PASS delete masuk blocked (negative)
+PASS delete + undo
+PASS edit exceeding blocked
+PASS future date blocked
+PASS rename person updates logs
+PASS delete div with people blocked
+PASS rename div cascades
+PASS no script injection
+PASS next month disabled
+PASS prev month renders
+PASS backup has data
+PASS wipe
+PASS restore
+PASS persist after reload
+PASS no page errors
+TOTAL 26 / 26
+=== webkit store ===
+PASS service worker active
+PASS SW controls page
+PASS second tab syncs
+PASS backup reminder shown
+PASS reminder hides after backup
+PASS loads offline
+PASS PDF offline
+PASS Excel offline
+PASS 14 months back renders
+PASS v1 migrated
+PASS beranda with 3000 logs < 2.5s
+PASS riwayat with 3000 logs < 2.5s
+PASS laporan with 3000 logs < 2.5s
+PASS no errors
+TOTAL 14 / 14
+=== webkit smoke ===
+m pdf ok
+m xlsx ok
+m ERR []
+d pdf ok
+d xlsx ok
+d ERR []
+n pdf ok
+n xlsx ok
+n ERR []
+=== webkit ui ===
+clip sr "Cari catatan" :: ['riwayat@1024x768/d', 'riwayat@1024x768/l', 'riwayat@1280x800/d', 'riwayat@1280x800/l', 'riwayat@1440x900/d', 'riwayat@1440x900/l'] 20
+small rSign 52x32 "" :: ['laporan@1024x768/d', 'laporan@1024x768/l', 'laporan@1280x800/d', 'laporan@1280x800/l', 'laporan@1440x900/d', 'laporan@1440x900/l'] 20
+=== firefox func ===
+PASS empty state shown
+PASS item title-case + unit
+PASS duplicate item blocked
+PASS person auto-filled
+PASS preview after = 7
+PASS log saved
+PASS form keeps person after save
+PASS over-take blocked
+PASS no extra log
+PASS masuk saved
+PASS low-stock warning shown
+PASS delete masuk blocked (negative)
+PASS delete + undo
+PASS edit exceeding blocked
+PASS future date blocked
+PASS rename person updates logs
+PASS delete div with people blocked
+PASS rename div cascades
+PASS no script injection
+PASS next month disabled
+PASS prev month renders
+PASS backup has data
+PASS wipe
+PASS restore
+PASS persist after reload
+PASS no page errors
+TOTAL 26 / 26
+=== firefox store ===
+PASS service worker active
+PASS SW controls page
+PASS second tab syncs
+PASS backup reminder shown
+PASS reminder hides after backup
+PASS loads offline
+PASS PDF offline
+PASS Excel offline
+PASS 14 months back renders
+PASS v1 migrated
+PASS beranda with 3000 logs < 2.5s
+PASS riwayat with 3000 logs < 2.5s
+PASS laporan with 3000 logs < 2.5s
+PASS no errors
+TOTAL 14 / 14
+=== firefox smoke ===
+m pdf ok
+m xlsx ok
+m ERR []
+d pdf ok
+d xlsx ok
+d ERR []
+n pdf ok
+n xlsx ok
+n ERR []
+=== firefox ui ===
+clip sr "Cari catatan" :: ['riwayat@1024x768/d', 'riwayat@1024x768/l', 'riwayat@1280x800/d', 'riwayat@1280x800/l', 'riwayat@1440x900/d', 'riwayat@1440x900/l'] 20
+small rSign 52x32 "" :: ['laporan@1024x768/d', 'laporan@1024x768/l', 'laporan@1280x800/d', 'laporan@1280x800/l', 'laporan@1440x900/d', 'laporan@1440x900/l'] 20
+=== axe ===
+AXE violations: 0
+mobile Performance: 88 | Accessibility: 100 | Best Practices: 100 | SEO: 100
+ - first-contentful-paint (0.48): First Contentful Paint
+ - largest-contentful-paint (0.76): Largest Contentful Paint
+ - largest-contentful-paint-element (0): Largest Contentful Paint element
+ - uses-long-cache-ttl (0.5): Serve static assets with an efficient cache policy
+ - offscreen-images (0.5): Defer offscreen images
+ - unused-javascript (0): Reduce unused JavaScript
+ - modern-image-formats (0.5): Serve images in next-gen formats
+ - uses-text-compression (0): Enable text compression
+ - cache-insight (0.5): Use efficient cache lifetimes
+ - document-latency-insight (0.5): Document request latency
+ - network-dependency-tree-insight (0): Network dependency tree
+desktop Performance: 99 | Accessibility: 100 | Best Practices: 100 | SEO: 100
+ - uses-long-cache-ttl (0.5): Serve static assets with an efficient cache policy
+ - unused-javascript (0): Reduce unused JavaScript
+ - modern-image-formats (0.5): Serve images in next-gen formats
+ - uses-text-compression (0): Enable text compression
+ - uses-responsive-images (0.5): Properly size images
+ - cache-insight (0.5): Use efficient cache lifetimes
+ - document-latency-insight (0.5): Document request latency
+ - image-delivery-insight (0.5): Improve image delivery
+ - network-dependency-tree-insight (0): Network dependency tree
