@@ -528,7 +528,7 @@ function bindTx(root,kind,p,d,editId,onSave){
   $$('[data-pick]',root).forEach(function(b){var k=b.getAttribute('data-pick'),h;
    if(k==='person')h=d.person?'<b>'+esc(d.person)+'</b>':'<b class="ph">Pilih nama karyawan</b>';
    if(k==='div')h=d.div?'<b>'+esc(d.div)+'</b>':'<b class="ph">Pilih divisi</b>';
-   if(k==='item'){var it=item(d.itemId);h=it?'<b>'+esc(it.name)+'</b><small>Sisa stok '+fmt(avail().sisa[it.id])+' '+esc(it.unit)+'</small>':'<b class="ph">Pilih barang</b>'}
+   if(k==='item'){var it=item(d.itemId);h=it?'<b>'+esc(it.name)+'</b><small>Sisa '+fmt(avail().sisa[it.id])+' '+esc(it.unit)+'</small>':'<b class="ph">Pilih barang</b>'}
    var vid=p+k+'V';b.setAttribute('aria-labelledby',b.getAttribute('aria-labelledby').split(' ')[0]+' '+vid);b.innerHTML='<span class="v" id="'+vid+'">'+h+'</span>'+ic('caret')});calc()}
  function calc(){var it=item(d.itemId),q=Math.max(0,parseInt(Q.value,10)||0),c=avail(),box=$('.sumr',root);
   if(!it){box.innerHTML='<div><dt>Total Stok</dt><dd>–</dd></div><div><dt>Sisa Stok Saat Ini</dt><dd>–</dd></div><div class="res"><dt>'+(o?'Sisa Stok Setelah Diambil':'Sisa Stok Setelah Masuk')+'</dt><dd>–</dd></div>';return}
