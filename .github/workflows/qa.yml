@@ -17,9 +17,9 @@ jobs:
         with: { node-version: '22' }
       - name: Install
         run: |
-          pip install playwright==1.49.1 openpyxl
-          python -m playwright install --with-deps chromium webkit firefox
-          npm i axe-core@4.10.2 --no-save
+          mkdir -p out
+          (pip install playwright openpyxl && python -m playwright install --with-deps chromium webkit firefox && npm i axe-core --no-save) 2>&1 | tail -40 | tee out/install.txt
+          python -c "import playwright,sys;print('playwright ok')" | tee -a out/install.txt
       - name: Serve
         run: |
           python -m http.server 8766 > /dev/null 2>&1 &
@@ -42,21 +42,34 @@ jobs:
           npx -y lighthouse@12 http://localhost:8766/index.html --quiet --preset=desktop --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=out/lh-desktop.json || true
           node -e "for(const f of ['mobile','desktop']){try{const r=require('./out/lh-'+f+'.json');console.log(f,Object.values(r.categories).map(c=>c.title+': '+Math.round(c.score*100)).join(' | '));const bad=Object.values(r.audits).filter(a=>a.score!==null&&a.score<0.9&&a.scoreDisplayMode!=='informative'&&a.scoreDisplayMode!=='notApplicable').map(a=>' - '+a.id+' ('+a.score+'): '+a.title);console.log(bad.slice(0,30).join('\n'))}catch(e){console.log(f,'n/a',e.message)}}" | tee -a out/report.txt
       - uses: actions/upload-artifact@v4
+        if: always()
         with: { name: pw, path: out }
   ios:
-    runs-on: macos-14
+    runs-on: macos-latest
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Simulators
-        run: xcrun simctl list devices available | grep -E "iPhone|iPad" | tee sims.txt
+        run: |
+          mkdir -p out
+          sw_vers | tee out/macos.txt
+          xcrun simctl list devices available | grep -E "iPhone|iPad" | tee sims.txt
       - name: Shots
         env: { TZ: Asia/Jakarta }
         run: |
           mkdir -p out
           python3 -m http.server 8766 > /dev/null 2>&1 &
           sleep 2
-          for DEV in "iPhone SE (3rd generation)" "iPhone 15" "iPhone 15 Pro Max" "iPad (10th generation)"; do
+          python3 - <<'PY'
+          import re
+          names=[re.sub(r"\s*\(([0-9A-F-]{36})\).*","",l).strip() for l in open("sims.txt") if re.search(r"[0-9A-F-]{36}",l)]
+          pick=[]
+          for pat in [r"^iPhone SE", r"^iPhone 1\d$", r"^iPhone 1\d Pro Max$", r"^iPad \("]:
+              m=[n for n in names if re.search(pat,n)]
+              if m and m[0] not in pick: pick.append(m[0])
+          open("devs.txt","w").write("\n".join(pick)+"\n"); print(pick)
+          PY
+          while IFS= read -r -u 3 DEV; do
             UDID=$(xcrun simctl list devices available | grep -F "$DEV (" | head -1 | grep -oE '[0-9A-F-]{36}')
             [ -z "$UDID" ] && { echo "no $DEV" | tee -a out/ios.txt; continue; }
             N=$(echo "$DEV" | tr -cd 'A-Za-z0-9')
@@ -79,9 +92,10 @@ jobs:
               xcrun simctl io $UDID screenshot "out/$N-$TH-direct-beranda.png"
             done
             xcrun simctl shutdown $UDID
-          done
-          cp sims.txt out/
+          done 3< devs.txt
+          cp sims.txt devs.txt out/
       - uses: actions/upload-artifact@v4
+        if: always()
         with: { name: ios, path: out }
   publish:
     needs: [playwright, ios]
@@ -92,9 +106,9 @@ jobs:
         with: { path: res }
       - name: Push results
         run: |
-          cd res
+          mkdir -p res; cd res
           git init -q; git checkout -q -b stok-ga-qa
           git config user.name qa-bot; git config user.email qa-bot@users.noreply.github.com
           echo "${{ github.sha }}" > SHA.txt
-          git add -A; git commit -qm "QA results ${{ github.sha }}"
+          git add -A; git commit -q --allow-empty -m "QA results ${{ github.sha }}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stok-ga-qa
