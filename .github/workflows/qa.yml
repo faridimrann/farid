@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: qa-stok-ga
+  cancel-in-progress: true
 jobs:
   playwright:
     runs-on: ubuntu-latest
@@ -41,9 +44,15 @@ jobs:
           npx -y lighthouse@12 http://localhost:8766/index.html --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=out/lh-mobile.json || true
           npx -y lighthouse@12 http://localhost:8766/index.html --quiet --preset=desktop --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=out/lh-desktop.json || true
           node -e "for(const f of ['mobile','desktop']){try{const r=require('./out/lh-'+f+'.json');console.log(f,Object.values(r.categories).map(c=>c.title+': '+Math.round(c.score*100)).join(' | '));const bad=Object.values(r.audits).filter(a=>a.score!==null&&a.score<0.9&&a.scoreDisplayMode!=='informative'&&a.scoreDisplayMode!=='notApplicable').map(a=>' - '+a.id+' ('+a.score+'): '+a.title);console.log(bad.slice(0,30).join('\n'))}catch(e){console.log(f,'n/a',e.message)}}" | tee -a out/report.txt
-      - uses: actions/upload-artifact@v4
+      - name: Push pw results
         if: always()
-        with: { name: pw, path: out }
+        run: |
+          mkdir -p out; cd out
+          git init -q; git checkout -q -b qa-pw
+          git config user.name qa-bot; git config user.email qa-bot@users.noreply.github.com
+          echo "${{ github.sha }}" > SHA.txt
+          git add -A; git commit -q --allow-empty -m "QA pw ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" qa-pw
   ios:
     runs-on: macos-latest
     timeout-minutes: 40
@@ -94,21 +103,12 @@ jobs:
             xcrun simctl shutdown $UDID
           done 3< devs.txt
           cp sims.txt devs.txt out/
-      - uses: actions/upload-artifact@v4
+      - name: Push ios results
         if: always()
-        with: { name: ios, path: out }
-  publish:
-    needs: [playwright, ios]
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with: { path: res }
-      - name: Push results
         run: |
-          mkdir -p res; cd res
-          git init -q; git checkout -q -b stok-ga-qa
+          mkdir -p out; cd out
+          git init -q; git checkout -q -b qa-ios
           git config user.name qa-bot; git config user.email qa-bot@users.noreply.github.com
           echo "${{ github.sha }}" > SHA.txt
-          git add -A; git commit -q --allow-empty -m "QA results ${{ github.sha }}"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stok-ga-qa
+          git add -A; git commit -q --allow-empty -m "QA ios ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" qa-ios
