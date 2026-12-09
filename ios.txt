@@ -1,0 +1,246 @@
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-beranda-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-beranda-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-beranda-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-catat-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-catat-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-catat-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-riwayat-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-riwayat-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-riwayat-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-laporan-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-laporan-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-laporan-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-data-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-data-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-data-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-picker.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-person.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-formerr.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-detail.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-edit.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-confirm.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-item.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-settings.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-karyawan.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-light-act-filled.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-beranda-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-beranda-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-beranda-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-catat-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-catat-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-catat-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-riwayat-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-riwayat-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-riwayat-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-laporan-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-laporan-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-laporan-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-data-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-data-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-data-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-picker.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-person.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-formerr.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-detail.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-edit.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-confirm.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-item.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-settings.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-karyawan.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: D1613D06-505D-4DBD-8A4C-0B8C672DA877 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone16e-dark-act-filled.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-beranda-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-beranda-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-beranda-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-catat-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-catat-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-catat-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-riwayat-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-riwayat-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-riwayat-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-laporan-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-laporan-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-laporan-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-data-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-data-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-data-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-picker.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-person.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-formerr.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-detail.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-edit.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-confirm.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-item.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-settings.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-karyawan.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-light-act-filled.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-dark-beranda-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-dark-beranda-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-dark-beranda-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-dark-catat-0.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-dark-catat-700.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-dark-catat-1400.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 56C1050C-D312-4FB0-877E-76051C6DDA7C (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/farid/farid/out/iPhone17-dark-riwayat-0.png
